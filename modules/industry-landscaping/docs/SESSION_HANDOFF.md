@@ -21,3 +21,12 @@ they actually run; the Core synchronization and CI are complete.
 
 Do not move industry behavior into Core or replace Core-owned branding, navigation,
 media, security, admin, and settings services.
+
+## December 17, 2026 handoff
+
+Next version 1.0.1 is a targeted responsive typography candidate. Core PR #41
+proved the prior 1.0.0 desktop workflow on both native databases and reproduced
+mobile home overflow. Keep the full browser gate; after module CI, synchronize
+the exact 1.0.1 runtime and verified package digest into Core and rerun all
+workflows. Retain existing theme versions because their files are unchanged.
+Do not treat this as production publication or live-host evidence.
