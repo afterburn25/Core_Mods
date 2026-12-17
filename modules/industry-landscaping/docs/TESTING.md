@@ -36,3 +36,16 @@ syntax lint and the repository PHP validator; both passed in
 - All four themes at desktop, tablet, and mobile sizes, including keyboard and contrast review.
 
 No unperformed deployment or browser check is claimed as passed.
+
+## 2026-12-17 — installed Core 2.6.2 browser regression
+
+[Core PR #41](https://github.com/afterburn25/Website_Core/pull/41) ran the exact
+1.0.0 artifact in Chromium on MySQL 8.4 and MariaDB 11.4. Both desktop cases
+passed public estimate submission, administrator review/status and notes
+persistence, and post-logout protection. Both mobile cases failed the home
+viewport check. Diagnostic run 50106276544 at `381f8786` measured 406px
+document scroll width at a 390px viewport, with a maintenance heading
+374px wide in a 326px column. The 1.0.1 candidate changes narrow heading
+font sizing and wrapping; the original browser assertion must pass without
+an exception. Do not credit the candidate until module and synchronized Core
+CI pass. No live host or alternate-theme visual acceptance is claimed.

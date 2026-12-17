@@ -29,11 +29,14 @@ Changing themes affects presentation only.
 
 ## Compatibility and installation
 
-Version **1.0.0** requires Website Core **2.0.7 or newer within the 2.x line** and
-Module API 1. Install `releases/industry-landscaping-1.0.0.zip` through Core's package
+Version **1.0.1** requires Website Core **2.0.7 or newer within the 2.x line** and
+Module API 1. Install `releases/industry-landscaping-1.0.1.zip` through Core's package
 installer. Install any desired theme ZIP separately through Appearance, then activate
 it there. The module seeds demonstration content only when its service table is empty;
 subsequent boots and upgrades preserve saved content and Core customization.
 
 Replace demonstration business copy, service areas, project details, and images before
 a customer launch.
+
+The 1.0.1 candidate adjusts narrow-screen display headings; acceptance against
+Core 2.6.2 remains required before promotion.

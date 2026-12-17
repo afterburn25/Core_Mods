@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1 — 2026-12-17 (candidate)
+
+- Adjusted mobile display heading size and wrapping to prevent horizontal
+  document overflow in the installed Bold Outdoors home page. Desktop layout,
+  navigation, content, schema and permissions are unchanged.
+- The Core Chromium acceptance job reproduced 406px document width at a
+  390px viewport on MySQL and MariaDB; rerun on the versioned candidate
+  before synchronization or release approval.
+
 ## 1.0.0 — 2026-10-24
 
 - Added MySQL/MariaDB and SQLite-safe tables with editable sample records.

@@ -1,6 +1,6 @@
 # Project Status
 
-**Version:** 1.0.0 synchronized release
+**Version:** 1.0.1 candidate (1.0.0 last synchronized release)
 **Branch:** `module/landscaping`
 **Default theme:** Landscaping — Bold Outdoors
 **Rules contract:** Cajun Web Pro Module Rules 1.1
@@ -29,3 +29,11 @@ Module CI and the synchronized latest-Core CI pass. Website Core 2.0.14 now carr
 the verified 1.0.0 runtime snapshot and builds dedicated landscaping TEST-BUNDLE and
 REPAIR-UPLOAD artifacts. Live-host browser, upgrade, and rollback acceptance remains
 recorded separately in `TESTING.md`; no unperformed external check is claimed.
+
+## 2026-12-17 candidate
+
+Core 2.6.2 installed Chromium acceptance confirmed the public desktop estimate
+and admin review flow on both native databases. At 390px the mobile home page
+overflowed to 406px due to a section heading; 1.0.1 scales narrow display
+headings and allows long words to wrap. Exact module CI and latest-Core
+browser synchronization remain pending. This does not establish hosted acceptance.
